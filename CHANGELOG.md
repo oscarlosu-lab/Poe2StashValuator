@@ -1,6 +1,6 @@
 # Changelog
 
-## v2.0.0 (2026-12-26)
+## v0.1.0-beta (Upcoming First Public Beta)
 
 ### English
 - Initial public binary release for Windows 10/11 (`win-x64` portable self-contained build).

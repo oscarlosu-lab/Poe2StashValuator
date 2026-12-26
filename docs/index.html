@@ -28,10 +28,10 @@
 <meta name="twitter:description" content="Quality-weighted PoE 2 stash valuator for Windows 10/11 and console players (PS5 / Xbox) with LAN QR mobile companion, TV tooltip OCR, Economy Heatmap, and 15 languages.">
 <meta name="twitter:image" content="https://raw.githubusercontent.com/oscarlosu-lab/Poe2StashValuator/main/docs/images/og-banner.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PoE2 Stash Valuator","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","softwareVersion":"2.0.0","license":"https://github.com/oscarlosu-lab/Poe2StashValuator/blob/main/LICENSE","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest","description":"Quality-based Path of Exile 2 stash valuator for Windows PC and Console (PS5/Xbox) with live market contrast, LAN QR mobile companion, TV OCR scanner, Economy Heatmap, and 15 languages."}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PoE2 Stash Valuator","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","softwareVersion":"0.1.0-beta","license":"https://github.com/oscarlosu-lab/Poe2StashValuator/blob/main/LICENSE","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/oscarlosu-lab/Poe2StashValuator/releases","description":"Quality-based Path of Exile 2 stash valuator for Windows PC and Console (PS5/Xbox) with live market contrast, LAN QR mobile companion, TV OCR scanner, Economy Heatmap, and 15 languages."}
 </script>
 <style>
-/* Hallmark · redesign: full · genre: modern-minimal · posture: restrained · surface: absolute · hero: headline, one sentence, actions · nav: top bar · footer: links · v2.0.0 */
+/* Hallmark · redesign: full · genre: modern-minimal · posture: restrained · surface: absolute · hero: headline, one sentence, actions · nav: top bar · footer: links · v0.1.0-beta */
 :root{
   --font-sans:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
   --font-display:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
@@ -182,7 +182,7 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
       <h1 data-i18n="hero_title">Price PoE 2 stash by real quality.</h1>
       <p class="lead" data-i18n="lead">Free for personal use on Windows 10/11 and built for both PC and <strong>console players (PS5 / Xbox)</strong>. Sync public and Merchant tabs via the official Trade2 API, score every item from <strong>Q0 to Q100</strong>, scan TV tooltips from your phone over QR Wi-Fi, and keep all data local in SQLite.</p>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download">Download v2.0.0 (Win x64)</span></a>
+        <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download">Download v0.1.0-beta</span></a>
         <a class="btn" href="https://github.com/oscarlosu-lab/Poe2StashValuator"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="btn_github">GitHub</span></a>
         <a class="btn" href="https://ko-fi.com/oscarlosu"><svg aria-hidden="true"><use href="#i-cup"/></svg><span data-i18n="btn_kofi">Support on Ko-fi</span></a>
       </div>
@@ -298,8 +298,8 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
     <div>
       <h2 id="h-console" data-i18n="h_console">Ready for Windows 10/11 and Console</h2>
       <p data-i18n="console_text">Portable self-contained release with zero installer clutter. Verify SHA-256 checksums, extract, and launch PoE2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.</p>
-      <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download2">Download Portable v2.0.0</span></a>
-      <p class="hash-note" data-i18n="hash_note">Official releases ship with SHA256SUMS.txt on GitHub Releases.</p>
+      <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download2">Get v0.1.0-beta</span></a>
+      <p class="hash-note" data-i18n="hash_note">First public Beta (v0.1.0-beta) ships with SHA256SUMS.txt on GitHub Releases.</p>
     </div>
     <ul>
       <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li1">Windows 10 / 11 (x64 portable ZIP, WebView2)</span></li>
@@ -317,7 +317,7 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
   <div class="wrap">
     <p data-i18n="footer">PoE2 Stash Valuator Non-Commercial Source-Available License (oscarlosu-lab). Free for personal use. Not affiliated with Grinding Gear Games.</p>
     <nav aria-label="Project links">
-      <a href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest" data-i18n="f_releases">Releases</a>
+      <a href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases" data-i18n="f_releases">Releases</a>
       <a href="https://github.com/oscarlosu-lab/Poe2StashValuator">GitHub</a>
       <a href="https://ko-fi.com/oscarlosu">Ko-fi</a>
       <a href="https://github.com/oscarlosu-lab/Poe2StashValuator/blob/main/SECURITY.md" data-i18n="f_security">Security</a>
@@ -334,8 +334,8 @@ const I18N = {
     nav_console: 'Console',
     hero_title: 'Price PoE 2 stash by real quality.',
     lead: 'Free for personal use on Windows 10/11 and built for both PC and <strong>console players (PS5 / Xbox)</strong>. Sync public and Merchant tabs via the official Trade2 API, score every item from <strong>Q0 to Q100</strong>, scan TV tooltips from your phone over QR Wi-Fi, and keep all data local in SQLite.',
-    btn_download: 'Download v2.0.0 (Win x64)',
-    btn_download2: 'Download Portable v2.0.0',
+    btn_download: 'Download v0.1.0-beta',
+    btn_download2: 'Get v0.1.0-beta',
     btn_github: 'GitHub',
     btn_kofi: 'Support on Ko-fi',
     s_engine: 'Pricing engine',
@@ -380,8 +380,8 @@ const I18N = {
     v_en_few: 'Few',
     v_15: '15 (RTL + official names)',
     h_console: 'Ready for Windows 10/11 and Console',
-    console_text: 'Portable self-contained release with zero installer clutter. Verify SHA-256 checksums, extract, and launch PoE2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.',
-    hash_note: 'Official releases ship with SHA256SUMS.txt on GitHub Releases.',
+    console_text: 'Upcoming portable self-contained Beta (v0.1.0-beta) with zero installer clutter. Verify SHA-256 checksums, extract, and launch PoE2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.',
+    hash_note: 'First public Beta (v0.1.0-beta) ships with SHA256SUMS.txt on GitHub Releases.',
     li1: 'Windows 10 / 11 (x64 portable ZIP, WebView2)',
     li2: 'PlayStation 5 & Xbox Series X|S via QR Mobile PWA',
     li3: 'Controller reprice checklist sorted by (Row, Column)',
@@ -400,8 +400,8 @@ const I18N = {
     nav_console: 'Consola',
     hero_title: 'Tasa tu alijo de PoE 2 por calidad real.',
     lead: 'Gratis para uso personal en Windows 10/11 y pensado para PC y <strong>jugadores de consola (PS5 / Xbox)</strong>. Sincroniza pestañas públicas y Merchant vía la API oficial de Trade2, puntúa cada objeto de <strong>Q0 a Q100</strong>, escanea tooltips de la TV desde el móvil por QR y guarda todo en SQLite local.',
-    btn_download: 'Descargar v2.0.0 (Win x64)',
-    btn_download2: 'Descargar Portable v2.0.0',
+    btn_download: 'Descargar v0.1.0-beta',
+    btn_download2: 'Descargar v0.1.0-beta',
     btn_github: 'GitHub',
     btn_kofi: 'Apoyar en Ko-fi',
     s_engine: 'Motor de precios',
@@ -446,8 +446,8 @@ const I18N = {
     v_en_few: 'Pocos',
     v_15: '15 (RTL + nombres oficiales)',
     h_console: 'Listo para Windows 10/11 y Consola',
-    console_text: 'Release portable autocontenida sin instaladores pesados. Verifica el SHA-256, descomprime y ejecuta PoE2StashValuator.exe. Conecta tu móvil a la misma red Wi-Fi para consola.',
-    hash_note: 'Las releases oficiales incluyen SHA256SUMS.txt en GitHub Releases.',
+    console_text: 'Primera Beta portable autocontenida (v0.1.0-beta) sin instaladores pesados. Verifica el SHA-256, descomprime y ejecuta PoE2StashValuator.exe. Conecta tu móvil a la misma red Wi-Fi para consola.',
+    hash_note: 'La primera Beta (v0.1.0-beta) incluirá SHA256SUMS.txt en GitHub Releases.',
     li1: 'Windows 10 / 11 (ZIP portable x64, WebView2)',
     li2: 'PlayStation 5 y Xbox Series X|S con PWA móvil por QR',
     li3: 'Checklist para mando ordenada por (Fila, Columna)',

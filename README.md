@@ -2,16 +2,16 @@
 
 [![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/oscarlosu)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20%2B%20Mobile%20LAN%20PWA-0078D4)
-![Release](https://img.shields.io/badge/Release-v2.0.0-c8a252)
+![Release](https://img.shields.io/badge/Release-v0.1.0--beta-c8a252)
 ![License](https://img.shields.io/badge/License-Non--Commercial%20Source--Available-c8a252)
 
-**English** | [Español](README_ES.md) | [Website](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Download v2.0.0](https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest)
+**English** | [Español](README_ES.md) | [Website](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Releases (v0.1.0-beta)](https://github.com/oscarlosu-lab/Poe2StashValuator/releases)
 
 A **quality-based Path of Exile 2 stash valuator** for Windows 10/11 desktop **and console players (PS5 / Xbox)**. It reads your public and Merchant stash tabs through the official Trade2 API, scores item quality (`0–100`, Grade `S–D`), contrasts prices against live market listings weighted by comparable quality, and includes a **Wi-Fi QR Mobile Companion with TV Tooltip OCR**, **Economy Heatmap**, **Controller Reprice Checklist**, and **15 languages**.
 
 ![PoE2 Stash Valuator Dashboard](docs/images/hero-dashboard.png)
 
-## Features (v2.0.0)
+## Features (v0.1.0-beta)
 
 - **Quality-Based Pricing (`quality_v2`)**: Parses real PoE 2 stat objects (`explicitMods`, `implicitMods`, `desecratedMods`, `craftedMods`), computes actual roll perfection within each tier, scores item quality (`Q0–Q100`, Grade `S/A/B/C/D`), excludes your own listing, rejects overpriced upper outliers (IQR), and weights comparables by quality similarity (`P25` fast sell, `P40` fair market, `P65` patient sell).
 - **Currency Protection**: Bulk Exchange prices from `poe2scout` and `poe.ninja` (>1,100 tracked items) stay authoritative so Trade2 price-fixers never overwrite currency valuations.
@@ -27,10 +27,10 @@ A **quality-based Path of Exile 2 stash valuator** for Windows 10/11 desktop **a
 
 This repository distributes **official compiled releases and documentation only**.
 
-1. Download **`Poe2StashValuator-v2.0.0-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest).
+1. Download **`Poe2StashValuator-v0.1.0-beta-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases) once published.
 2. Verify the download integrity in PowerShell:
    ```powershell
-   Get-FileHash .\Poe2StashValuator-v2.0.0-win-x64.zip -Algorithm SHA256
+   Get-FileHash .\Poe2StashValuator-v0.1.0-beta-win-x64.zip -Algorithm SHA256
    ```
 3. Extract to any folder and run **`Poe2StashValuator.exe`**.
 4. Ensure **Microsoft Edge WebView2 Runtime** is installed (preinstalled on Windows 11).
