@@ -1,0 +1,46 @@
+# PoE2 Stash Valuator
+
+[![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/oscarlosu)
+![Plataforma](https://img.shields.io/badge/Plataforma-Windows%2010%2F11%20%2B%20M%C3%B3vil%20LAN%20PWA-0078D4)
+![Versión](https://img.shields.io/badge/Release-v2.0.0-c8a252)
+![Licencia](https://img.shields.io/badge/Licencia-Non--Commercial%20Source--Available-c8a252)
+
+[English](README.md) | **Español** | [Web oficial](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Descargar v2.0.0](https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest)
+
+**Tasador de alijo de Path of Exile 2 basado en la calidad real del objeto** para Windows 10/11 y **jugadores de consola (PS5 / Xbox)**. Lee tus pestañas públicas y Merchant Tabs vía la API oficial de Trade2, puntúa la calidad de cada objeto (`0–100`, Grado `S–D`), contrasta precios con comparables de calidad similar en el mercado en vivo e incluye **Companion Móvil por QR con escáner OCR de TV**, **Heatmap de Economía**, **lista guiada para mando** y **15 idiomas**.
+
+![Panel principal de PoE2 Stash Valuator](docs/images/hero-dashboard.png)
+
+## Características (v2.0.0)
+
+- **Valoración por calidad (`quality_v2`)**: lee mods reales de PoE 2 (`explicitMods`, `implicitMods`, `desecratedMods`, `craftedMods`), calcula la perfección de cada roll dentro de su tier, asigna calidad (`Q0–Q100`, Grado `S/A/B/C/D`), excluye tu propio anuncio, rechaza extremos caros (IQR) y pondera por similitud de calidad (`P25` venta rápida, `P40` valor justo, `P65` paciente).
+- **Protección de divisas**: los precios verificados de `poe2scout` y `poe.ninja` (>1.100 objetos) prevalecen para evitar ruido de price-fixers en divisas.
+- **Sesión oficial WebView2 y ritmo natural**: inicio de sesión dentro de la propia app sin extraer cookies. Limitador adaptativo por política con esperas persistentes y perfiles de ritmo (`Seguro`, `Conservador`, `Rápido`).
+- **Pensado para consola (PS5 / Xbox)**: servidor LAN PWA integrado (puerto `5282`) con código QR offline. Abre la app en tu móvil o tablet por Wi-Fi para ver tu alijo, re-etiquetar por `(Fila, Columna)` o escanear tooltips de la TV.
+- **Escáner OCR nativo de tooltips de TV**: procesa fotos de la tele, ajusta contraste, detecta rareza y aplica búsqueda difusa contra `poe2scout` y los stats oficiales de PoE 2.
+- **Heatmap de Economía y Conversor**: subidas y bajadas (`24h` / `7d`), Top Gainers/Losers y conversor rápido `Divine ↔ Exalted ↔ Chaos`.
+- **Mapa de alijo y Regex**: vista `12×12` / `24×24` Quad con mapa de calor y generador de Regex en 1 clic (`≤ 250` caracteres).
+- **15 idiomas + nombres oficiales**: detección automática del idioma del sistema con botón `EN ↔ Sistema`, soporte RTL para árabe y nombres oficiales localizados.
+- **Privacidad y Diagnóstico 1-clic**: base de datos SQLite 100% local (`%LocalAppData%\Poe2StashValuator\data.db`) e informe de diagnóstico enmascarado de solo lectura.
+
+## Instalación (Windows 10/11)
+
+Este repositorio distribuye **únicamente releases compiladas oficiales y documentación**.
+
+1. Descarga **`Poe2StashValuator-v2.0.0-win-x64.zip`** y **`SHA256SUMS.txt`** desde [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest).
+2. Comprueba la integridad en PowerShell:
+   ```powershell
+   Get-FileHash .\Poe2StashValuator-v2.0.0-win-x64.zip -Algorithm SHA256
+   ```
+3. Descomprime en cualquier carpeta y ejecuta **`Poe2StashValuator.exe`**.
+4. Asegúrate de tener **Microsoft Edge WebView2 Runtime** (preinstalado en Windows 11).
+
+## Apoyar el proyecto
+
+Si PoE2 Stash Valuator te resulta útil, puedes apoyar el desarrollo en [Ko-fi](https://ko-fi.com/oscarlosu).
+
+## Licencia
+
+Distribuido bajo **Non-Commercial Source-Available License with Mandatory Attribution (`oscarlosu-lab`)**. Gratuito para uso personal no comercial. Consulta [LICENSE](LICENSE).
+
+Proyecto no afiliado, respaldado ni patrocinado por Grinding Gear Games.

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE2 Stash Valuator: quality-based Path of Exile 2 stash pricing for PC and Console</title>
+<meta name="description" content="Free for personal use, quality-based Path of Exile 2 stash valuator for Windows PC and console players (PS5 / Xbox). Real mod roll scoring (Q0-Q100), live Trade2 contrast without overpriced outliers, LAN QR mobile companion, TV OCR scanner, Economy Heatmap, and 15 languages.">
+<meta name="keywords" content="Path of Exile 2, PoE2 stash valuator, PoE2 price checker, PoE2 console PS5 Xbox, poe2scout, Trade2, OCR tooltip scanner, economy heatmap, mobile QR companion">
+<meta name="author" content="oscarlosu-lab">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#121013">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="canonical" href="https://oscarlosu-lab.github.io/Poe2StashValuator/">
+<link rel="alternate" hreflang="en" href="https://oscarlosu-lab.github.io/Poe2StashValuator/">
+<link rel="alternate" hreflang="es" href="https://oscarlosu-lab.github.io/Poe2StashValuator/">
+<link rel="alternate" hreflang="x-default" href="https://oscarlosu-lab.github.io/Poe2StashValuator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PoE2 Stash Valuator">
+<meta property="og:url" content="https://oscarlosu-lab.github.io/Poe2StashValuator/">
+<meta property="og:title" content="PoE2 Stash Valuator: price your stash by real item quality">
+<meta property="og:description" content="Quality-weighted PoE 2 stash valuator for Windows 10/11 and console players (PS5 / Xbox) with LAN QR mobile companion, TV tooltip OCR, Economy Heatmap, and 15 languages.">
+<meta property="og:image" content="https://raw.githubusercontent.com/oscarlosu-lab/Poe2StashValuator/main/docs/images/og-banner.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PoE2 Stash Valuator: price your stash by real item quality">
+<meta name="twitter:description" content="Quality-weighted PoE 2 stash valuator for Windows 10/11 and console players (PS5 / Xbox) with LAN QR mobile companion, TV tooltip OCR, Economy Heatmap, and 15 languages.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/oscarlosu-lab/Poe2StashValuator/main/docs/images/og-banner.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PoE2 Stash Valuator","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","softwareVersion":"2.0.0","license":"https://github.com/oscarlosu-lab/Poe2StashValuator/blob/main/LICENSE","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest","description":"Quality-based Path of Exile 2 stash valuator for Windows PC and Console (PS5/Xbox) with live market contrast, LAN QR mobile companion, TV OCR scanner, Economy Heatmap, and 15 languages."}
+</script>
+<style>
+/* Hallmark · redesign: full · genre: modern-minimal · posture: restrained · surface: absolute · hero: headline, one sentence, actions · nav: top bar · footer: links · v2.0.0 */
+:root{
+  --font-sans:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
+  --font-display:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
+  --font-mono:"Cascadia Mono",Consolas,ui-monospace,monospace;
+  --bg:#121013;
+  --surface:#1a171c;
+  --surface-2:#221e25;
+  --line:#342e38;
+  --text:#f0ebe3;
+  --muted:#a69c92;
+  --accent:#d8ae56;
+  --accent-hover:#e8c474;
+  --accent-ink:#1a1306;
+  --ok:#7cc99a;
+  --frame:#0c0a0d;
+  --radius:6px;
+  --wrap:1160px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.6 var(--font-sans)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--text);text-decoration-color:var(--accent);text-underline-offset:3px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--accent-ink);padding:8px 12px;z-index:10}
+.skip:focus{left:8px}
+
+/* top bar */
+.bar{border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:650;font-family:var(--font-display);font-size:1.05rem}
+.brand img{width:30px;height:30px;border-radius:6px}
+.bar nav{display:flex;gap:20px;margin-left:auto;font-size:.95rem}
+.bar nav a{text-decoration:none;color:var(--muted)}
+.bar nav a:hover{color:var(--text)}
+.lang-switch{display:inline-flex;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.lang-switch button{border:0;background:transparent;color:var(--muted);padding:4px 12px;font:600 .85rem var(--font-sans);cursor:pointer}
+.lang-switch button + button{border-left:1px solid var(--line)}
+.lang-switch button.active{background:var(--surface-2);color:var(--text);box-shadow:inset 0 -2px 0 var(--accent)}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:52px;align-items:center;padding-top:56px;padding-bottom:56px}
+h1{font-family:var(--font-display);font-weight:650;font-size:clamp(2rem,3.6vw,3rem);line-height:1.1;letter-spacing:-.015em;margin:0 0 16px;max-width:16ch;text-wrap:balance}
+.lead{color:var(--muted);font-size:1.06rem;margin:0 0 28px;max-width:54ch}
+.lead strong{color:var(--text);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:var(--radius);font-weight:600;text-decoration:none;white-space:nowrap;border:1px solid var(--line);color:var(--text);background:var(--surface);transition:border-color .15s,background-color .15s}
+.btn:hover{border-color:var(--muted);color:var(--text)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:var(--accent-ink)}
+.btn svg{width:18px;height:18px;flex:none}
+
+.specs{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:24px;border-top:1px solid var(--line);font-size:.93rem;max-width:440px}
+.specs dt,.specs dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.specs dt{color:var(--muted)}
+.specs dd{font-family:var(--font-mono);text-align:right}
+
+.device{margin:0;background:var(--frame);border:1px solid var(--line);border-radius:10px;padding:8px 8px 0}
+.device img{border-radius:4px}
+.device figcaption{color:var(--muted);font-size:.88rem;padding:8px 4px 12px}
+
+/* sections */
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--font-display);font-weight:600;font-size:clamp(1.5rem,2.4vw,1.9rem);letter-spacing:-.01em;margin:0 0 24px}
+
+.shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.shots figure{margin:0}
+.shots img{border:1px solid var(--line);border-radius:var(--radius);width:100%}
+.shots figcaption{color:var(--muted);font-size:.92rem;margin-top:8px;max-width:54ch}
+
+.quality-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.q-card{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.q-card h3{font-family:var(--font-display);font-size:1.05rem;margin:0 0 8px;color:var(--accent)}
+.q-card p{margin:0;color:var(--muted);font-size:.95rem}
+
+.cmp{width:100%;border-collapse:collapse;font-size:.96rem}
+.cmp th,.cmp td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp thead th{font-weight:600;color:var(--muted);font-size:.9rem;border-bottom-color:var(--muted)}
+.cmp tbody th{font-weight:400;color:var(--muted)}
+.cmp .us{background:var(--surface);color:var(--text)}
+.cmp thead .us{color:var(--accent);box-shadow:inset 0 2px 0 var(--accent)}
+.table-scroll{overflow-x:auto}
+
+.hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.hw ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.hw li{padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:center}
+.hw li svg{width:18px;height:18px;color:var(--ok);flex:none}
+.hw p{color:var(--muted);margin:0 0 20px;max-width:52ch}
+.hash-note{font-size:.86rem;color:var(--muted);margin-top:16px}
+
+footer{border-top:1px solid var(--line);padding:36px 0 48px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:flex-start}
+footer p{margin:0;max-width:62ch}
+footer nav{display:flex;gap:20px}
+footer a{color:var(--muted)}
+
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:40px}
+  .shots,.hw,.quality-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .bar nav{display:none}
+  .lang-switch{margin-left:auto}
+  .specs{max-width:none}
+  section{padding:48px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+html, body { overflow-x: clip; }
+a:active, button:active { transform: translateY(1px); }
+button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-allowed; pointer-events: none; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m13.5 5-3 14"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c0 1 1 1.3 1 2.3M12 3.5c0 1 1 1.3 1 2.3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></symbol>
+</svg>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/logo.png" alt="PoE2 Stash Valuator" width="30" height="30">PoE2 Stash Valuator</a>
+    <nav aria-label="Sections">
+      <a href="#features" data-i18n="nav_features">Features</a>
+      <a href="#quality" data-i18n="nav_quality">Quality Pricing</a>
+      <a href="#compare" data-i18n="nav_cmp">Compare</a>
+      <a href="#console" data-i18n="nav_console">Console</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" id="btn-en" class="active" aria-pressed="true" onclick="setLang('en')">EN</button>
+      <button type="button" id="btn-es" aria-pressed="false" onclick="setLang('es')">ES</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1 data-i18n="hero_title">Price PoE 2 stash by real quality.</h1>
+      <p class="lead" data-i18n="lead">Free for personal use on Windows 10/11 and built for both PC and <strong>console players (PS5 / Xbox)</strong>. Sync public and Merchant tabs via the official Trade2 API, score every item from <strong>Q0 to Q100</strong>, scan TV tooltips from your phone over QR Wi-Fi, and keep all data local in SQLite.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download">Download v2.0.0 (Win x64)</span></a>
+        <a class="btn" href="https://github.com/oscarlosu-lab/Poe2StashValuator"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="btn_github">GitHub</span></a>
+        <a class="btn" href="https://ko-fi.com/oscarlosu"><svg aria-hidden="true"><use href="#i-cup"/></svg><span data-i18n="btn_kofi">Support on Ko-fi</span></a>
+      </div>
+      <dl class="specs">
+        <dt data-i18n="s_engine">Pricing engine</dt><dd>Quality P25 / P40 / P65</dd>
+        <dt data-i18n="s_sources">Market sources</dt><dd>poe2scout + poe.ninja + Trade2</dd>
+        <dt data-i18n="s_mobile">Mobile companion</dt><dd>LAN QR PWA + TV OCR</dd>
+        <dt data-i18n="s_langs">Languages</dt><dd>15 (RTL + official names)</dd>
+        <dt data-i18n="s_platform">Platform</dt><dd>Windows 10/11 portable</dd>
+      </dl>
+    </div>
+    <figure class="device">
+      <img src="images/hero-dashboard.png" alt="PoE2 Stash Valuator desktop dashboard with organized stash tabs and quality grades" width="1280" height="720" fetchpriority="high">
+      <figcaption data-i18n="cap1">Organized stash tabs, real-time quality badges (Q0-Q100), interactive stash grid, and live market valuation.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section id="features" aria-labelledby="h-features">
+  <div class="wrap">
+    <h2 id="h-features" data-i18n="h_features">Built for PC and couch trading</h2>
+    <div class="shots">
+      <figure>
+        <img src="images/hero-dashboard.png" alt="Desktop dashboard showing stash tabs, quality pills, and valuation card" loading="lazy" width="1280" height="720">
+        <figcaption data-i18n="cap2">Click any stash tab to sort items, inspect real mod tiers, and contrast against similar market listings in one click.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/mobile-ocr.png" alt="Mobile companion scanning a TV tooltip for instant Path of Exile 2 market pricing" loading="lazy" width="1280" height="720">
+        <figcaption data-i18n="cap3">Scan the offline QR code from your phone over Wi-Fi to photograph TV tooltips with native Windows OCR and reprice with a controller.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="quality" aria-labelledby="h-quality">
+  <div class="wrap">
+    <h2 id="h-quality" data-i18n="h_quality">How quality-based pricing works</h2>
+    <div class="quality-grid">
+      <article class="q-card">
+        <h3 data-i18n="q1_t">Real rolls and tiers</h3>
+        <p data-i18n="q1_p">Parses Path of Exile 2 explicit, implicit, desecrated, and crafted mod objects directly. Calculates actual roll perfection inside each tier, % quality, sockets, DPS, and synergy.</p>
+      </article>
+      <article class="q-card">
+        <h3 data-i18n="q2_t">No overpriced inflation</h3>
+        <p data-i18n="q2_p">Excludes your own listings, trims extreme high outliers with IQR, weights listings by quality similarity, and targets realistic selling bands (P25 fast, P40 fair, P65 patient).</p>
+      </article>
+      <article class="q-card">
+        <h3 data-i18n="q3_t">Protected currency rates</h3>
+        <p data-i18n="q3_p">Authoritative Exchange rates from poe2scout and poe.ninja stay protected so Trade2 price-fixers cannot overwrite Divine, Chaos, or bulk currency values.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="compare" aria-labelledby="h-cmp">
+  <div class="wrap">
+    <h2 id="h-cmp" data-i18n="h_cmp">PoE2 Stash Valuator vs common workflows</h2>
+    <div class="table-scroll">
+    <table class="cmp">
+      <thead>
+        <tr>
+          <th scope="col" data-i18n="th_feature">Feature</th>
+          <th scope="col" data-i18n="th_manual">Manual Trade2</th>
+          <th scope="col" data-i18n="th_overlay">PC-only overlays</th>
+          <th scope="col" class="us">PoE2 Stash Valuator</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" data-i18n="r_tabs">Full stash tab audit</th>
+          <td data-i18n="v_slow">One item at a time</td>
+          <td data-i18n="v_no">No</td>
+          <td class="us" data-i18n="v_yes_tabs">Yes (public + Merchant tabs)</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="r_qual">Quality-weighted pricing</th>
+          <td data-i18n="v_manual">Manual math</td>
+          <td data-i18n="v_partial">Basic filters</td>
+          <td class="us" data-i18n="v_yes_qual">Yes (Q0-Q100 + P25-P65)</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="r_console">PS5 / Xbox TV OCR + QR</th>
+          <td data-i18n="v_no">No</td>
+          <td data-i18n="v_no">No</td>
+          <td class="us" data-i18n="v_yes_console">Yes (LAN PWA + WinRT OCR)</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="r_heat">Economy Heatmap &amp; Converter</th>
+          <td data-i18n="v_no">No</td>
+          <td data-i18n="v_rare">Separate website</td>
+          <td class="us" data-i18n="v_yes_heat">Built in (24h / 7d)</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="r_privacy">Local-only SQLite privacy</th>
+          <td data-i18n="v_na">Browser only</td>
+          <td data-i18n="v_varies">Varies</td>
+          <td class="us" data-i18n="v_yes_priv">100% local + WebView2 login</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="r_i18n">Languages</th>
+          <td data-i18n="v_some">Official sites</td>
+          <td data-i18n="v_en_few">Few</td>
+          <td class="us" data-i18n="v_15">15 (RTL + official names)</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</section>
+
+<section id="console" aria-labelledby="h-console">
+  <div class="wrap hw">
+    <div>
+      <h2 id="h-console" data-i18n="h_console">Ready for Windows 10/11 and Console</h2>
+      <p data-i18n="console_text">Portable self-contained release with zero installer clutter. Verify SHA-256 checksums, extract, and launch PoE2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.</p>
+      <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download2">Download Portable v2.0.0</span></a>
+      <p class="hash-note" data-i18n="hash_note">Official releases ship with SHA256SUMS.txt on GitHub Releases.</p>
+    </div>
+    <ul>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li1">Windows 10 / 11 (x64 portable ZIP, WebView2)</span></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li2">PlayStation 5 &amp; Xbox Series X|S via QR Mobile PWA</span></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li3">Controller reprice checklist sorted by (Row, Column)</span></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li4">1-click stash regex generator (under 250 characters)</span></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li5">Adaptive Trade2 pacing (Safe / Conservative / Fast)</span></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li6">Read-only 1-click masked diagnostic report</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p data-i18n="footer">PoE2 Stash Valuator Non-Commercial Source-Available License (oscarlosu-lab). Free for personal use. Not affiliated with Grinding Gear Games.</p>
+    <nav aria-label="Project links">
+      <a href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases/latest" data-i18n="f_releases">Releases</a>
+      <a href="https://github.com/oscarlosu-lab/Poe2StashValuator">GitHub</a>
+      <a href="https://ko-fi.com/oscarlosu">Ko-fi</a>
+      <a href="https://github.com/oscarlosu-lab/Poe2StashValuator/blob/main/SECURITY.md" data-i18n="f_security">Security</a>
+    </nav>
+  </div>
+</footer>
+<script>
+const I18N = {
+  en: {
+    skip: 'Skip to content',
+    nav_features: 'Features',
+    nav_quality: 'Quality Pricing',
+    nav_cmp: 'Compare',
+    nav_console: 'Console',
+    hero_title: 'Price PoE 2 stash by real quality.',
+    lead: 'Free for personal use on Windows 10/11 and built for both PC and <strong>console players (PS5 / Xbox)</strong>. Sync public and Merchant tabs via the official Trade2 API, score every item from <strong>Q0 to Q100</strong>, scan TV tooltips from your phone over QR Wi-Fi, and keep all data local in SQLite.',
+    btn_download: 'Download v2.0.0 (Win x64)',
+    btn_download2: 'Download Portable v2.0.0',
+    btn_github: 'GitHub',
+    btn_kofi: 'Support on Ko-fi',
+    s_engine: 'Pricing engine',
+    s_sources: 'Market sources',
+    s_mobile: 'Mobile companion',
+    s_langs: 'Languages',
+    s_platform: 'Platform',
+    cap1: 'Organized stash tabs, real-time quality badges (Q0-Q100), interactive stash grid, and live market valuation.',
+    h_features: 'Built for PC and couch trading',
+    cap2: 'Click any stash tab to sort items, inspect real mod tiers, and contrast against similar market listings in one click.',
+    cap3: 'Scan the offline QR code from your phone over Wi-Fi to photograph TV tooltips with native Windows OCR and reprice with a controller.',
+    h_quality: 'How quality-based pricing works',
+    q1_t: 'Real rolls and tiers',
+    q1_p: 'Parses Path of Exile 2 explicit, implicit, desecrated, and crafted mod objects directly. Calculates actual roll perfection inside each tier, % quality, sockets, DPS, and synergy.',
+    q2_t: 'No overpriced inflation',
+    q2_p: 'Excludes your own listings, trims extreme high outliers with IQR, weights listings by quality similarity, and targets realistic selling bands (P25 fast, P40 fair, P65 patient).',
+    q3_t: 'Protected currency rates',
+    q3_p: 'Authoritative Exchange rates from poe2scout and poe.ninja stay protected so Trade2 price-fixers cannot overwrite Divine, Chaos, or bulk currency values.',
+    h_cmp: 'PoE2 Stash Valuator vs common workflows',
+    th_feature: 'Feature',
+    th_manual: 'Manual Trade2',
+    th_overlay: 'PC-only overlays',
+    r_tabs: 'Full stash tab audit',
+    v_slow: 'One item at a time',
+    v_no: 'No',
+    v_yes_tabs: 'Yes (public + Merchant tabs)',
+    r_qual: 'Quality-weighted pricing',
+    v_manual: 'Manual math',
+    v_partial: 'Basic filters',
+    v_yes_qual: 'Yes (Q0-Q100 + P25-P65)',
+    r_console: 'PS5 / Xbox TV OCR + QR',
+    v_yes_console: 'Yes (LAN PWA + WinRT OCR)',
+    r_heat: 'Economy Heatmap & Converter',
+    v_rare: 'Separate website',
+    v_yes_heat: 'Built in (24h / 7d)',
+    r_privacy: 'Local-only SQLite privacy',
+    v_na: 'Browser only',
+    v_varies: 'Varies',
+    v_yes_priv: '100% local + WebView2 login',
+    r_i18n: 'Languages',
+    v_some: 'Official sites',
+    v_en_few: 'Few',
+    v_15: '15 (RTL + official names)',
+    h_console: 'Ready for Windows 10/11 and Console',
+    console_text: 'Portable self-contained release with zero installer clutter. Verify SHA-256 checksums, extract, and launch PoE2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.',
+    hash_note: 'Official releases ship with SHA256SUMS.txt on GitHub Releases.',
+    li1: 'Windows 10 / 11 (x64 portable ZIP, WebView2)',
+    li2: 'PlayStation 5 & Xbox Series X|S via QR Mobile PWA',
+    li3: 'Controller reprice checklist sorted by (Row, Column)',
+    li4: '1-click stash regex generator (under 250 characters)',
+    li5: 'Adaptive Trade2 pacing (Safe / Conservative / Fast)',
+    li6: 'Read-only 1-click masked diagnostic report',
+    f_releases: 'Releases',
+    f_security: 'Security',
+    footer: 'PoE2 Stash Valuator Non-Commercial Source-Available License (oscarlosu-lab). Free for personal use. Not affiliated with Grinding Gear Games.'
+  },
+  es: {
+    skip: 'Saltar al contenido',
+    nav_features: 'Funciones',
+    nav_quality: 'Calidad',
+    nav_cmp: 'Comparativa',
+    nav_console: 'Consola',
+    hero_title: 'Tasa tu alijo de PoE 2 por calidad real.',
+    lead: 'Gratis para uso personal en Windows 10/11 y pensado para PC y <strong>jugadores de consola (PS5 / Xbox)</strong>. Sincroniza pestañas públicas y Merchant vía la API oficial de Trade2, puntúa cada objeto de <strong>Q0 a Q100</strong>, escanea tooltips de la TV desde el móvil por QR y guarda todo en SQLite local.',
+    btn_download: 'Descargar v2.0.0 (Win x64)',
+    btn_download2: 'Descargar Portable v2.0.0',
+    btn_github: 'GitHub',
+    btn_kofi: 'Apoyar en Ko-fi',
+    s_engine: 'Motor de precios',
+    s_sources: 'Fuentes de mercado',
+    s_mobile: 'Companion móvil',
+    s_langs: 'Idiomas',
+    s_platform: 'Plataforma',
+    cap1: 'Pestañas ordenadas, calidad en vivo (Q0-Q100), mapa interactivo del alijo y valor de mercado actual.',
+    h_features: 'Pensado para PC y consola',
+    cap2: 'Pulsa cualquier pestaña para ordenar objetos, revisar tiers reales y contrastar con comparables del mercado en un clic.',
+    cap3: 'Escanea el código QR offline desde tu móvil por Wi-Fi para fotografiar tooltips de la TV con OCR nativo de Windows y re-etiquetar con mando.',
+    h_quality: 'Cómo funciona el precio por calidad',
+    q1_t: 'Rolls y tiers reales',
+    q1_p: 'Lee directamente los mods explicit, implicit, desecrated y crafted de PoE 2. Calcula la perfección real de cada roll dentro de su tier, calidad, engarces, DPS y sinergia.',
+    q2_t: 'Sin inflar por el más caro',
+    q2_p: 'Excluye tus propios anuncios, recorta extremos caros con IQR, pondera por similitud de calidad y calcula bandas realistas (P25 rápida, P40 justa, P65 paciente).',
+    q3_t: 'Divisas protegidas',
+    q3_p: 'Los precios verificados del Exchange (poe2scout y poe.ninja) se protegen para que los price-fixers de Trade2 no alteren Divine, Chaos ni divisas bulk.',
+    h_cmp: 'PoE2 Stash Valuator frente a otros flujos',
+    th_feature: 'Función',
+    th_manual: 'Trade2 manual',
+    th_overlay: 'Overlays solo PC',
+    r_tabs: 'Auditoría completa del alijo',
+    v_slow: 'De uno en uno',
+    v_no: 'No',
+    v_yes_tabs: 'Sí (públicas + Merchant)',
+    r_qual: 'Precio ponderado por calidad',
+    v_manual: 'Cálculo manual',
+    v_partial: 'Filtros básicos',
+    v_yes_qual: 'Sí (Q0-Q100 + P25-P65)',
+    r_console: 'PS5 / Xbox TV OCR + QR',
+    v_yes_console: 'Sí (PWA LAN + WinRT OCR)',
+    r_heat: 'Heatmap y conversor',
+    v_rare: 'Web externa',
+    v_yes_heat: 'Integrado (24h / 7d)',
+    r_privacy: 'Privacidad SQLite local',
+    v_na: 'Solo navegador',
+    v_varies: 'Variable',
+    v_yes_priv: '100% local + login WebView2',
+    r_i18n: 'Idiomas',
+    v_some: 'Webs oficiales',
+    v_en_few: 'Pocos',
+    v_15: '15 (RTL + nombres oficiales)',
+    h_console: 'Listo para Windows 10/11 y Consola',
+    console_text: 'Release portable autocontenida sin instaladores pesados. Verifica el SHA-256, descomprime y ejecuta PoE2StashValuator.exe. Conecta tu móvil a la misma red Wi-Fi para consola.',
+    hash_note: 'Las releases oficiales incluyen SHA256SUMS.txt en GitHub Releases.',
+    li1: 'Windows 10 / 11 (ZIP portable x64, WebView2)',
+    li2: 'PlayStation 5 y Xbox Series X|S con PWA móvil por QR',
+    li3: 'Checklist para mando ordenada por (Fila, Columna)',
+    li4: 'Generador Regex en 1 clic (menos de 250 caracteres)',
+    li5: 'Ritmo adaptativo Trade2 (Seguro / Conservador / Rápido)',
+    li6: 'Diagnóstico enmascarado de solo lectura en 1 clic',
+    f_releases: 'Versiones',
+    f_security: 'Seguridad',
+    footer: 'Licencia Non-Commercial Source-Available de PoE2 Stash Valuator (oscarlosu-lab). Gratis para uso personal. Sin afiliación con Grinding Gear Games.'
+  }
+};
+function setLang(lang) {
+  const dict = I18N[lang] || I18N.en;
+  document.documentElement.lang = lang;
+  ['en', 'es'].forEach(code => {
+    const b = document.getElementById('btn-' + code);
+    b.classList.toggle('active', lang === code);
+    b.setAttribute('aria-pressed', String(lang === code));
+  });
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.getAttribute('data-i18n');
+    if (dict[k] !== undefined) el.innerHTML = dict[k];
+  });
+  try { localStorage.setItem('poe2sv_lang', lang); } catch {}
+}
+(function() {
+  let saved = null;
+  try { saved = localStorage.getItem('poe2sv_lang'); } catch {}
+  const initial = saved || (navigator.language && navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en');
+  if (initial !== 'en') setLang(initial);
+})();
+</script>
+</body>
+</html>
