@@ -187,8 +187,8 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
         <a class="btn" href="https://ko-fi.com/oscarlosu"><svg aria-hidden="true"><use href="#i-cup"/></svg><span data-i18n="btn_kofi">Support on Ko-fi</span></a>
       </div>
       <dl class="specs">
-        <dt data-i18n="s_engine">Pricing engine</dt><dd>Quality P25 / P40 / P65</dd>
-        <dt data-i18n="s_sources">Market sources</dt><dd>poe2scout + poe.ninja + Trade2</dd>
+        <dt data-i18n="s_engine">Pricing engine</dt><dd>Time to sell + quality</dd>
+        <dt data-i18n="s_sources">Market sources</dt><dd>Currency Exchange + Trade2 + poe2scout + poe.ninja</dd>
         <dt data-i18n="s_mobile">Mobile companion</dt><dd>LAN QR PWA + TV OCR</dd>
         <dt data-i18n="s_langs">Languages</dt><dd>15 (RTL + official names)</dd>
         <dt data-i18n="s_platform">Platform</dt><dd>Windows 10/11 portable</dd>
@@ -227,11 +227,11 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
       </article>
       <article class="q-card">
         <h3 data-i18n="q2_t">No overpriced inflation</h3>
-        <p data-i18n="q2_p">Excludes your own listings, trims extreme high outliers with IQR, weights listings by quality similarity, and targets realistic selling bands (P25 fast, P40 fair, P65 patient).</p>
+        <p data-i18n="q2_p">It asks more while listings sell within hours, and stops where they pile up. Slow markets compare items by quality.</p>
       </article>
       <article class="q-card">
         <h3 data-i18n="q3_t">Protected currency rates</h3>
-        <p data-i18n="q3_p">Authoritative Exchange rates from poe2scout and poe.ninja stay protected so Trade2 price-fixers cannot overwrite Divine, Chaos, or bulk currency values.</p>
+        <p data-i18n="q3_p">Currency is priced by what players actually paid, from the hourly history of the in-game Currency Exchange, with poe2scout and poe.ninja as backup, so price-fixers cannot distort it.</p>
       </article>
     </div>
   </div>
@@ -261,7 +261,7 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
           <th scope="row" data-i18n="r_qual">Quality-weighted pricing</th>
           <td data-i18n="v_manual">Manual math</td>
           <td data-i18n="v_partial">Basic filters</td>
-          <td class="us" data-i18n="v_yes_qual">Yes (Q0-Q100 + P25-P65)</td>
+          <td class="us" data-i18n="v_yes_qual">Yes (time to sell + quality)</td>
         </tr>
         <tr>
           <th scope="row" data-i18n="r_console">PS5 / Xbox TV OCR + QR</th>
@@ -297,7 +297,7 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
   <div class="wrap hw">
     <div>
       <h2 id="h-console" data-i18n="h_console">Ready for Windows 10/11 and Console</h2>
-      <p data-i18n="console_text">Portable self-contained release with zero installer clutter. Verify SHA-256 checksums, extract, and launch PoE2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.</p>
+      <p data-i18n="console_text">Portable self-contained release with zero installer clutter. Verify SHA-256 checksums, extract, and launch Poe2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.</p>
       <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download2">Get v0.1.0-beta</span></a>
       <p class="hash-note" data-i18n="hash_note">First public Beta (v0.1.0-beta) ships with SHA256SUMS.txt on GitHub Releases.</p>
     </div>
@@ -351,9 +351,9 @@ const I18N = {
     q1_t: 'Real rolls and tiers',
     q1_p: 'Parses Path of Exile 2 explicit, implicit, desecrated, and crafted mod objects directly. Calculates actual roll perfection inside each tier, % quality, sockets, DPS, and synergy.',
     q2_t: 'No overpriced inflation',
-    q2_p: 'Excludes your own listings, trims extreme high outliers with IQR, weights listings by quality similarity, and targets realistic selling bands (P25 fast, P40 fair, P65 patient).',
+    q2_p: 'It asks more while listings sell within hours, and stops where they pile up. Slow markets compare items by quality.',
     q3_t: 'Protected currency rates',
-    q3_p: 'Authoritative Exchange rates from poe2scout and poe.ninja stay protected so Trade2 price-fixers cannot overwrite Divine, Chaos, or bulk currency values.',
+    q3_p: 'Currency is priced by what players actually paid, from the hourly history of the in-game Currency Exchange, with poe2scout and poe.ninja as backup, so price-fixers cannot distort it.',
     h_cmp: 'PoE2 Stash Valuator vs common workflows',
     th_feature: 'Feature',
     th_manual: 'Manual Trade2',
@@ -365,7 +365,7 @@ const I18N = {
     r_qual: 'Quality-weighted pricing',
     v_manual: 'Manual math',
     v_partial: 'Basic filters',
-    v_yes_qual: 'Yes (Q0-Q100 + P25-P65)',
+    v_yes_qual: 'Yes (time to sell + quality)',
     r_console: 'PS5 / Xbox TV OCR + QR',
     v_yes_console: 'Yes (LAN PWA + WinRT OCR)',
     r_heat: 'Economy Heatmap & Converter',
@@ -380,7 +380,7 @@ const I18N = {
     v_en_few: 'Few',
     v_15: '15 (RTL + official names)',
     h_console: 'Ready for Windows 10/11 and Console',
-    console_text: 'Upcoming portable self-contained Beta (v0.1.0-beta) with zero installer clutter. Verify SHA-256 checksums, extract, and launch PoE2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.',
+    console_text: 'Portable self-contained beta (v0.1.0-beta) with zero installer clutter. Verify SHA-256 checksums, extract, and launch Poe2StashValuator.exe. Connect your phone on the same Wi-Fi network for console trading.',
     hash_note: 'First public Beta (v0.1.0-beta) ships with SHA256SUMS.txt on GitHub Releases.',
     li1: 'Windows 10 / 11 (x64 portable ZIP, WebView2)',
     li2: 'PlayStation 5 & Xbox Series X|S via QR Mobile PWA',
@@ -417,9 +417,9 @@ const I18N = {
     q1_t: 'Rolls y tiers reales',
     q1_p: 'Lee directamente los mods explicit, implicit, desecrated y crafted de PoE 2. Calcula la perfección real de cada roll dentro de su tier, calidad, engarces, DPS y sinergia.',
     q2_t: 'Sin inflar por el más caro',
-    q2_p: 'Excluye tus propios anuncios, recorta extremos caros con IQR, pondera por similitud de calidad y calcula bandas realistas (P25 rápida, P40 justa, P65 paciente).',
+    q2_p: 'Pide más mientras los anuncios se venden en horas y se para donde se acumulan. Si se vende poco, compara por calidad.',
     q3_t: 'Divisas protegidas',
-    q3_p: 'Los precios verificados del Exchange (poe2scout y poe.ninja) se protegen para que los price-fixers de Trade2 no alteren Divine, Chaos ni divisas bulk.',
+    q3_p: 'Las divisas se tasan por lo que los jugadores han pagado de verdad, según el historial por horas del Currency Exchange del juego, con poe2scout y poe.ninja como respaldo, para que los price-fixers no las alteren.',
     h_cmp: 'PoE2 Stash Valuator frente a otros flujos',
     th_feature: 'Función',
     th_manual: 'Trade2 manual',
@@ -431,7 +431,7 @@ const I18N = {
     r_qual: 'Precio ponderado por calidad',
     v_manual: 'Cálculo manual',
     v_partial: 'Filtros básicos',
-    v_yes_qual: 'Sí (Q0-Q100 + P25-P65)',
+    v_yes_qual: 'Sí (tiempo de venta + calidad)',
     r_console: 'PS5 / Xbox TV OCR + QR',
     v_yes_console: 'Sí (PWA LAN + WinRT OCR)',
     r_heat: 'Heatmap y conversor',
@@ -446,8 +446,8 @@ const I18N = {
     v_en_few: 'Pocos',
     v_15: '15 (RTL + nombres oficiales)',
     h_console: 'Listo para Windows 10/11 y Consola',
-    console_text: 'Primera Beta portable autocontenida (v0.1.0-beta) sin instaladores pesados. Verifica el SHA-256, descomprime y ejecuta PoE2StashValuator.exe. Conecta tu móvil a la misma red Wi-Fi para consola.',
-    hash_note: 'La primera Beta (v0.1.0-beta) incluirá SHA256SUMS.txt en GitHub Releases.',
+    console_text: 'Primera Beta portable autocontenida (v0.1.0-beta) sin instaladores pesados. Verifica el SHA-256, descomprime y ejecuta Poe2StashValuator.exe. Conecta tu móvil a la misma red Wi-Fi para consola.',
+    hash_note: 'La primera Beta (v0.1.0-beta) incluye SHA256SUMS.txt en GitHub Releases.',
     li1: 'Windows 10 / 11 (ZIP portable x64, WebView2)',
     li2: 'PlayStation 5 y Xbox Series X|S con PWA móvil por QR',
     li3: 'Checklist para mando ordenada por (Fila, Columna)',

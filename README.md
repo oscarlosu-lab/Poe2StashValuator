@@ -13,8 +13,8 @@ A **quality-based Path of Exile 2 stash valuator** for Windows 10/11 desktop **a
 
 ## Features (v0.1.0-beta)
 
-- **Quality-Based Pricing (`quality_v2`)**: Parses real PoE 2 stat objects (`explicitMods`, `implicitMods`, `desecratedMods`, `craftedMods`), computes actual roll perfection within each tier, scores item quality (`Q0–Q100`, Grade `S/A/B/C/D`), excludes your own listing, rejects overpriced upper outliers (IQR), and weights comparables by quality similarity (`P25` fast sell, `P40` fair market, `P65` patient sell).
-- **Currency Protection**: Bulk Exchange prices from `poe2scout` and `poe.ninja` (>1,100 tracked items) stay authoritative so Trade2 price-fixers never overwrite currency valuations.
+- **Prices Like a Real Buyer**: Every item without an Exchange price is compared with real instant-buyout listings on Trade2: rares by the mods that matter, bases and tablets by type and uses left, gems by level and sockets. It weighs the listings as good as yours, skips lone bargains, and says so when there is nothing to compare. Item quality (`Q0–Q100`, Grade `S/A/B/C/D`) is still scored from actual rolls.
+- **Real Currency Prices**: Currency, Fates, essences and other Exchange goods are priced by what players actually paid, from the hourly history of the in-game Currency Exchange, with `poe2scout` and `poe.ninja` as backup.
 - **Official WebView2 Session & Natural Pacing**: Sign in directly inside an isolated WebView2 drawer with no cookie extraction. Adaptive per-policy rate limiting with persistent cooldowns and human-like pacing (`Safe`, `Conservative`, `Fast`).
 - **Console-First Companion (PS5 / Xbox)**: Built-in LAN PWA server (port `5282`) with an offline QR code. Open it on any phone or tablet over Wi-Fi to browse your stash, track controller repricing by `(Row, Column)`, or snap a photo of your TV.
 - **Native Windows TV Tooltip OCR**: Captures dark TV tooltips, inverts/enhances contrast, detects rarity headers, and fuzzy-matches names and mods against live market data and official PoE 2 stats.
@@ -27,7 +27,7 @@ A **quality-based Path of Exile 2 stash valuator** for Windows 10/11 desktop **a
 
 This repository distributes **official compiled releases and documentation only**.
 
-1. Download **`Poe2StashValuator-v0.1.0-beta-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases) once published.
+1. Download **`Poe2StashValuator-v0.1.0-beta-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
 2. Verify the download integrity in PowerShell:
    ```powershell
    Get-FileHash .\Poe2StashValuator-v0.1.0-beta-win-x64.zip -Algorithm SHA256

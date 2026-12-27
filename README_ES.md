@@ -13,8 +13,8 @@
 
 ## Características (v0.1.0-beta)
 
-- **Valoración por calidad (`quality_v2`)**: lee mods reales de PoE 2 (`explicitMods`, `implicitMods`, `desecratedMods`, `craftedMods`), calcula la perfección de cada roll dentro de su tier, asigna calidad (`Q0–Q100`, Grado `S/A/B/C/D`), excluye tu propio anuncio, rechaza extremos caros (IQR) y pondera por similitud de calidad (`P25` venta rápida, `P40` valor justo, `P65` paciente).
-- **Protección de divisas**: los precios verificados de `poe2scout` y `poe.ninja` (>1.100 objetos) prevalecen para evitar ruido de price-fixers en divisas.
+- **Precios como los de un comprador real**: todo lo que no tiene precio en el Exchange se compara con anuncios reales de compra inmediata en Trade2: los raros por los mods que importan, las bases y tablillas por tipo y usos restantes, y las gemas por nivel y huecos. Da peso a los anuncios tan buenos como el tuyo, ignora la ganga suelta y te avisa si no hay nada con qué comparar. La calidad (`Q0–Q100`, Grado `S/A/B/C/D`) se sigue puntuando con los rolls reales.
+- **Precios reales de divisas**: divisas, Destinos, esencias y demás objetos del Exchange se tasan por lo que los jugadores han pagado de verdad, según el historial por horas del Currency Exchange del juego, con `poe2scout` y `poe.ninja` como respaldo.
 - **Sesión oficial WebView2 y ritmo natural**: inicio de sesión dentro de la propia app sin extraer cookies. Limitador adaptativo por política con esperas persistentes y perfiles de ritmo (`Seguro`, `Conservador`, `Rápido`).
 - **Pensado para consola (PS5 / Xbox)**: servidor LAN PWA integrado (puerto `5282`) con código QR offline. Abre la app en tu móvil o tablet por Wi-Fi para ver tu alijo, re-etiquetar por `(Fila, Columna)` o escanear tooltips de la TV.
 - **Escáner OCR nativo de tooltips de TV**: procesa fotos de la tele, ajusta contraste, detecta rareza y aplica búsqueda difusa contra `poe2scout` y los stats oficiales de PoE 2.
@@ -27,7 +27,7 @@
 
 Este repositorio distribuye **únicamente releases compiladas oficiales y documentación**.
 
-1. Descarga **`Poe2StashValuator-v0.1.0-beta-win-x64.zip`** y **`SHA256SUMS.txt`** desde [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases) cuando esté publicada.
+1. Descarga **`Poe2StashValuator-v0.1.0-beta-win-x64.zip`** y **`SHA256SUMS.txt`** desde [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
 2. Comprueba la integridad en PowerShell:
    ```powershell
    Get-FileHash .\Poe2StashValuator-v0.1.0-beta-win-x64.zip -Algorithm SHA256
