@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.1.1-beta (2026-12-27)
+
+### English
+- Android app (8.0 or later): it works without a PC and without signing in.
+- The photo scanner has been rebuilt. It compares each line with the official list of item names and modifiers, so it no longer mistakes game buttons for items.
+- It reads the game in English and in the language of the app (Spanish, German, French or Portuguese). Spanish is the one tested in depth.
+- If it does not recognize an item it says so, instead of guessing.
+- A scanned rare is priced with the same method as one read from the stash.
+- On a new installation, prices are downloaded with the first scan.
+- It is a beta: prices are estimates, and the scanner needs a close, sharp photo of the item box.
+
+### Español
+- App para Android (8.0 o posterior): funciona sin PC y sin iniciar sesión.
+- El escáner de fotos está rehecho. Compara cada línea con la lista oficial de nombres y modificadores, y ya no confunde los botones del juego con objetos.
+- Lee el juego en inglés y en el idioma de la app (español, alemán, francés o portugués). El español es el que está probado a fondo.
+- Si no reconoce un objeto, lo dice en vez de inventárselo.
+- Un raro escaneado se tasa con el mismo método que uno leído del alijo.
+- En una instalación nueva, los precios se descargan con el primer escaneo.
+- Es una beta: los precios son estimaciones, y el escáner necesita una foto cercana y nítida del cuadro del objeto.
+
 ## v0.1.0-beta (2026-12-27, first public beta)
 
 ### English
