@@ -1,5 +1,27 @@
 # Changelog
 
+## v0.2.0-beta (2026-12-28)
+
+### English
+- Item score from 0 to 100, with the tier, the roll and the points of every modifier. A photo and the stash give the same score, on PC and on Android.
+- Advice for each item: identify, sell, check its price, craft, use or discard.
+- Score for your build: paste your Path of Building code in Settings to see the change in damage and survival. It is an estimate and does not cover the damage of weapons for attacks.
+- New photo reader on Windows and Android, which works without internet. Two readings are compared with the official lists of the game.
+- Waystones, gems and unidentified items are recognized as such, and uniques with ornaments around their name are found.
+- If a number cannot be read, the app says so instead of giving a score.
+- Tap an item of your stash on the phone to see its score.
+- The downloads are bigger because the reader comes inside.
+
+### Español
+- Nota del objeto de 0 a 100, con el nivel, la tirada y los puntos de cada modificador. Una foto y el alijo dan la misma nota, en PC y en Android.
+- Consejo para cada objeto: identificar, vender, mirar precio, mejorar, usar o descartar.
+- Nota para tu build: pega tu código de Path of Building en Configuración y verás el cambio en daño y aguante. Es una estimación y no calcula el daño de las armas para ataques.
+- Lector de fotos nuevo en Windows y Android, que funciona sin internet. Hace dos lecturas y las compara con las listas oficiales del juego.
+- Las piedras guía, las gemas y los objetos sin identificar se reconocen como tales, y se encuentran los únicos con adornos alrededor del nombre.
+- Si no puede leer un número, la app lo dice en vez de dar una nota.
+- Toca un objeto de tu alijo en el móvil para ver su nota.
+- Las descargas pesan más porque el lector va dentro.
+
 ## v0.1.1-beta (2026-12-27)
 
 ### English

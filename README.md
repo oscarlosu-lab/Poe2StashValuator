@@ -5,18 +5,22 @@
 ![Release](https://img.shields.io/badge/Release-v0.1.1--beta-c8a252)
 ![License](https://img.shields.io/badge/License-Non--Commercial%20Source--Available-c8a252)
 
-**English** | [Español](README_ES.md) | [Website](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Easy guide](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#en-que) | [Releases (v0.1.1-beta)](https://github.com/oscarlosu-lab/Poe2StashValuator/releases)
+**English** | [Español](README_ES.md) | [Website](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Easy guide](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#en-que) | [Releases (v0.2.0-beta)](https://github.com/oscarlosu-lab/Poe2StashValuator/releases)
 
 A **quality-based Path of Exile 2 stash valuator** for Windows 10/11, Android **and console players (PS5 / Xbox)**. It reads your public and Merchant stash tabs through the official Trade2 API, scores item quality (`0–100`, Grade `S–D`), contrasts prices against live market listings weighted by comparable quality, and includes a **Wi-Fi QR Mobile Companion with TV Tooltip OCR**, **Economy Heatmap**, **Controller Reprice Checklist**, and **15 languages**.
 
 ![PoE2 Stash Valuator Dashboard](docs/images/hero-dashboard.png)
 
+![Real photo of a TV and the result on the phone](docs/images/scan-gloves.jpg)
+
 **New here?** Read the [easy guide with videos](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#en-que): it explains everything from scratch, with practical cases.
 
 [![Watch the first steps](docs/video/start-en.jpg)](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#en-empezar)
 
-## Features (v0.1.1-beta)
+## Features (v0.2.0-beta)
 
+- **Item score (0–100), the same on PC and phone**: tier, roll and usefulness of every modifier, one by one, and what to do with the item: identify, sell, check its price, craft, use or discard.
+- **For your build**: paste your Path of Building code in Settings and see how much damage and survival an item would give you. It is an estimate, and optional.
 - **Prices Like a Real Buyer**: Every item without an Exchange price is compared with real instant-buyout listings on Trade2: rares by the mods that matter, bases and tablets by type and uses left, gems by level and sockets. It weighs the listings as good as yours, skips lone bargains, and says so when there is nothing to compare. Item quality (`Q0–Q100`, Grade `S/A/B/C/D`) is still scored from actual rolls.
 - **Real Currency Prices**: Currency, Fates, essences and other Exchange goods are priced by what players actually paid, from the hourly history of the in-game Currency Exchange, with `poe2scout` and `poe.ninja` as backup.
 - **Official WebView2 Session & Natural Pacing**: Sign in directly inside an isolated WebView2 drawer with no cookie extraction. Adaptive per-policy rate limiting with persistent cooldowns and human-like pacing (`Safe`, `Conservative`, `Fast`).
@@ -32,17 +36,17 @@ A **quality-based Path of Exile 2 stash valuator** for Windows 10/11, Android **
 
 This repository distributes **official compiled releases and documentation only**.
 
-1. Download **`Poe2StashValuator-v0.1.1-beta-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
+1. Download **`Poe2StashValuator-v0.2.0-beta-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
 2. Verify the download integrity in PowerShell:
    ```powershell
-   Get-FileHash .\Poe2StashValuator-v0.1.1-beta-win-x64.zip -Algorithm SHA256
+   Get-FileHash .\Poe2StashValuator-v0.2.0-beta-win-x64.zip -Algorithm SHA256
    ```
 3. Extract to any folder and run **`Poe2StashValuator.exe`**.
 4. Ensure **Microsoft Edge WebView2 Runtime** is installed (preinstalled on Windows 11).
 
 ## Installation (Android 8 or later)
 
-1. On the phone, download **`Poe2StashValuator-v0.1.1-beta-android.apk`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
+1. On the phone, download **`Poe2StashValuator-v0.2.0-beta-android.apk`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
 2. Open it and allow the installation from that source.
 3. Newer versions install over the previous one and keep your data.
 
