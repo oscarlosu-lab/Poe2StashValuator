@@ -224,8 +224,8 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
     <h2 id="h-quality" data-i18n="h_quality">How quality-based pricing works</h2>
     <div class="quality-grid">
       <article class="q-card">
-        <h3 data-i18n="q1_t">Real rolls and tiers</h3>
-        <p data-i18n="q1_p">Parses Path of Exile 2 explicit, implicit, desecrated, and crafted mod objects directly. Calculates actual roll perfection inside each tier, % quality, sockets, DPS, and synergy.</p>
+        <h3 data-i18n="q1_t">A score you can understand</h3>
+        <p data-i18n="q1_p">Rare and magic items get 0 to 100 points. You see the tier, the roll and the points of every modifier, and the same item scores the same in your stash and in a photo.</p>
       </article>
       <article class="q-card">
         <h3 data-i18n="q2_t">No overpriced inflation</h3>
@@ -234,6 +234,18 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
       <article class="q-card">
         <h3 data-i18n="q3_t">Protected currency rates</h3>
         <p data-i18n="q3_p">Currency is priced by what players actually paid, from the hourly history of the in-game Currency Exchange, with poe2scout and poe.ninja as backup, so price-fixers cannot distort it.</p>
+      </article>
+      <article class="q-card">
+        <h3 data-i18n="q4_t">It tells you what to do</h3>
+        <p data-i18n="q4_p">Identify, sell, check its price, craft, use or discard: each item comes with one clear piece of advice.</p>
+      </article>
+      <article class="q-card">
+        <h3 data-i18n="q5_t">Does it suit your build?</h3>
+        <p data-i18n="q5_p">Optional: paste your Path of Building code and see how much damage and survival an item would give you compared with what you wear. It is an estimate.</p>
+      </article>
+      <article class="q-card">
+        <h3 data-i18n="q6_t">Photos read without internet</h3>
+        <p data-i18n="q6_p">The reader comes inside the app, on Windows and on Android. It reads each photo twice and checks every line against the official lists of the game. If a number cannot be read, it says so.</p>
       </article>
     </div>
   </div>
@@ -353,8 +365,14 @@ const I18N = {
     cap2: 'Click any stash tab to sort items, inspect real mod tiers, and contrast against similar market listings in one click.',
     cap3: 'Photograph an item on your TV and see what it is worth. On Android the app works on its own; other phones connect to the PC with a QR code.',
     h_quality: 'How quality-based pricing works',
-    q1_t: 'Real rolls and tiers',
-    q1_p: 'Parses Path of Exile 2 explicit, implicit, desecrated, and crafted mod objects directly. Calculates actual roll perfection inside each tier, % quality, sockets, DPS, and synergy.',
+    q1_t: 'A score you can understand',
+    q1_p: 'Rare and magic items get 0 to 100 points. You see the tier, the roll and the points of every modifier, and the same item scores the same in your stash and in a photo.',
+    q4_t: 'It tells you what to do',
+    q4_p: 'Identify, sell, check its price, craft, use or discard: each item comes with one clear piece of advice.',
+    q5_t: 'Does it suit your build?',
+    q5_p: 'Optional: paste your Path of Building code and see how much damage and survival an item would give you compared with what you wear. It is an estimate.',
+    q6_t: 'Photos read without internet',
+    q6_p: 'The reader comes inside the app, on Windows and on Android. It reads each photo twice and checks every line against the official lists of the game. If a number cannot be read, it says so.',
     q2_t: 'No overpriced inflation',
     q2_p: 'It asks more while listings sell within hours, and stops where they pile up. Slow markets compare items by quality.',
     q3_t: 'Protected currency rates',
@@ -421,8 +439,14 @@ const I18N = {
     cap2: 'Pulsa cualquier pestaña para ordenar objetos, revisar tiers reales y contrastar con comparables del mercado en un clic.',
     cap3: 'Haz una foto a un objeto en la tele y mira cuánto vale. En Android la app funciona sola; otros móviles se conectan al PC con un código QR.',
     h_quality: 'Cómo funciona el precio por calidad',
-    q1_t: 'Rolls y tiers reales',
-    q1_p: 'Lee directamente los mods explicit, implicit, desecrated y crafted de PoE 2. Calcula la perfección real de cada roll dentro de su tier, calidad, engarces, DPS y sinergia.',
+    q1_t: 'Una nota que se entiende',
+    q1_p: 'Los objetos raros y mágicos llevan de 0 a 100 puntos. Ves el nivel, la tirada y los puntos de cada modificador, y un mismo objeto saca la misma nota en tu alijo y en una foto.',
+    q4_t: 'Te dice qué hacer',
+    q4_p: 'Identificar, vender, mirar precio, mejorar, usar o descartar: cada objeto trae un consejo claro.',
+    q5_t: '¿Le sirve a tu build?',
+    q5_p: 'Opcional: pega tu código de Path of Building y mira cuánto daño y aguante te daría un objeto frente a lo que llevas. Es una estimación.',
+    q6_t: 'Lee fotos sin internet',
+    q6_p: 'El lector va dentro de la app, en Windows y en Android. Lee cada foto dos veces y compara cada línea con las listas oficiales del juego. Si no puede leer un número, te lo dice.',
     q2_t: 'Sin inflar por el más caro',
     q2_p: 'Pide más mientras los anuncios se venden en horas y se para donde se acumulan. Si se vende poco, compara por calidad.',
     q3_t: 'Divisas protegidas',

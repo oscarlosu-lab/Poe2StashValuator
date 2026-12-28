@@ -2,7 +2,7 @@
 
 [![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/oscarlosu)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows%2010%2F11%20%2B%20Android-0078D4)
-![Versión](https://img.shields.io/badge/Release-v0.1.1--beta-c8a252)
+![Versión](https://img.shields.io/badge/Release-v0.2.0--beta-c8a252)
 ![Licencia](https://img.shields.io/badge/Licencia-Non--Commercial%20Source--Available-c8a252)
 
 [English](README.md) | **Español** | [Web oficial](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Manual fácil](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#es-que) | [Releases (v0.2.0-beta)](https://github.com/oscarlosu-lab/Poe2StashValuator/releases)
