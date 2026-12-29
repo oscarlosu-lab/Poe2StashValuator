@@ -28,10 +28,10 @@
 <meta name="twitter:description" content="Quality-weighted PoE 2 stash valuator for Windows 10/11 and console players (PS5 / Xbox) with LAN QR mobile companion, TV tooltip OCR, Economy Heatmap, and 15 languages.">
 <meta name="twitter:image" content="https://raw.githubusercontent.com/oscarlosu-lab/Poe2StashValuator/main/docs/images/og-banner.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PoE2 Stash Valuator","operatingSystem":"Windows 10, Windows 11, Android 8.0","applicationCategory":"GameApplication","softwareVersion":"0.2.0-beta","license":"https://github.com/oscarlosu-lab/Poe2StashValuator/blob/main/LICENSE","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/oscarlosu-lab/Poe2StashValuator/releases","description":"Quality-based Path of Exile 2 stash valuator for Windows PC and Console (PS5/Xbox) with live market contrast, LAN QR mobile companion, TV OCR scanner, Economy Heatmap, and 15 languages."}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PoE2 Stash Valuator","operatingSystem":"Windows 10, Windows 11, Android 8.0","applicationCategory":"GameApplication","softwareVersion":"0.2.1-beta","license":"https://github.com/oscarlosu-lab/Poe2StashValuator/blob/main/LICENSE","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/oscarlosu-lab/Poe2StashValuator/releases","description":"Quality-based Path of Exile 2 stash valuator for Windows PC and Console (PS5/Xbox) with live market contrast, LAN QR mobile companion, TV OCR scanner, Economy Heatmap, and 15 languages."}
 </script>
 <style>
-/* Hallmark · redesign: full · genre: modern-minimal · posture: restrained · surface: absolute · hero: headline, one sentence, actions · nav: top bar · footer: links · v0.2.0-beta */
+/* Hallmark · redesign: full · genre: modern-minimal · posture: restrained · surface: absolute · hero: headline, one sentence, actions · nav: top bar · footer: links · v0.2.1-beta */
 :root{
   --font-sans:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,sans-serif;
   --font-display:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif;
@@ -183,7 +183,7 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
       <h1 data-i18n="hero_title">Price PoE 2 stash by real quality.</h1>
       <p class="lead" data-i18n="lead">Free for personal use on Windows 10/11 and Android, and built for both PC and <strong>console players (PS5 / Xbox)</strong>. Sync public and Merchant tabs via the official Trade2 API, score every item from <strong>Q0 to Q100</strong>, scan TV tooltips with your phone, and keep all data local in SQLite.</p>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download">Download v0.2.0-beta</span></a>
+        <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download">Download v0.2.1-beta</span></a>
         <a class="btn" href="manual.html"><span data-i18n="btn_manual">Easy guide with videos</span></a>
         <a class="btn" href="https://github.com/oscarlosu-lab/Poe2StashValuator"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="btn_github">GitHub</span></a>
         <a class="btn" href="https://ko-fi.com/oscarlosu"><svg aria-hidden="true"><use href="#i-cup"/></svg><span data-i18n="btn_kofi">Support on Ko-fi</span></a>
@@ -312,11 +312,11 @@ button:disabled, input:disabled, select:disabled { opacity: 0.45; cursor: not-al
     <div>
       <h2 id="h-console" data-i18n="h_console">Ready for Windows 10/11, Android and Console</h2>
       <p data-i18n="console_text">On Windows, extract the zip and open Poe2StashValuator.exe: there is no installer. On Android, open the .apk on your phone: it works on its own, without a PC. On an iPhone, use it through the PC over the same Wi-Fi.</p>
-      <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download2">Get v0.2.0-beta</span></a>
-      <p class="hash-note" data-i18n="hash_note">v0.2.0-beta ships with SHA256SUMS.txt, so you can check your download.</p>
+      <a class="btn primary" href="https://github.com/oscarlosu-lab/Poe2StashValuator/releases"><svg aria-hidden="true"><use href="#i-down"/></svg><span data-i18n="btn_download2">Get v0.2.1-beta</span></a>
+      <p class="hash-note" data-i18n="hash_note">v0.2.1-beta ships with SHA256SUMS.txt, so you can check your download.</p>
     </div>
     <ul>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li1">Windows 10 / 11 (x64 portable ZIP, WebView2)</span></li>
+      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li1">Windows 10 / 11 (single-exe portable ZIP, 2 files, WebView2)</span></li>
       <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li2">Android 8 or later (.apk, no PC needed)</span></li>
       <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li3">Controller reprice checklist sorted by (Row, Column)</span></li>
       <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="li4">1-click stash regex generator (under 250 characters)</span></li>
@@ -351,8 +351,8 @@ const I18N = {
     btn_manual: 'Easy guide with videos',
     hero_title: 'Price PoE 2 stash by real quality.',
     lead: 'Free for personal use on Windows 10/11 and Android, and built for both PC and <strong>console players (PS5 / Xbox)</strong>. Sync public and Merchant tabs via the official Trade2 API, score every item from <strong>Q0 to Q100</strong>, scan TV tooltips with your phone, and keep all data local in SQLite.',
-    btn_download: 'Download v0.2.0-beta',
-    btn_download2: 'Get v0.2.0-beta',
+    btn_download: 'Download v0.2.1-beta',
+    btn_download2: 'Get v0.2.1-beta',
     btn_github: 'GitHub',
     btn_kofi: 'Support on Ko-fi',
     s_engine: 'Pricing engine',
@@ -404,8 +404,8 @@ const I18N = {
     v_15: '15 (RTL + official names)',
     h_console: 'Ready for Windows 10/11, Android and Console',
     console_text: 'On Windows, extract the zip and open Poe2StashValuator.exe: there is no installer. On Android, open the .apk on your phone: it works on its own, without a PC. On an iPhone, use it through the PC over the same Wi-Fi.',
-    hash_note: 'v0.2.0-beta ships with SHA256SUMS.txt, so you can check your download.',
-    li1: 'Windows 10 / 11 (x64 portable ZIP, WebView2)',
+    hash_note: 'v0.2.1-beta ships with SHA256SUMS.txt, so you can check your download.',
+    li1: 'Windows 10 / 11 (single-exe portable ZIP, 2 files, WebView2)',
     li2: 'Android 8 or later (.apk, no PC needed)',
     li3: 'Controller reprice checklist sorted by (Row, Column)',
     li4: '1-click stash regex generator (under 250 characters)',
@@ -425,8 +425,8 @@ const I18N = {
     btn_manual: 'Manual fácil con vídeos',
     hero_title: 'Tasa tu alijo de PoE 2 por calidad real.',
     lead: 'Gratis para uso personal en Windows 10/11 y Android, y pensado para PC y <strong>jugadores de consola (PS5 / Xbox)</strong>. Sincroniza pestañas públicas y Merchant vía la API oficial de Trade2, puntúa cada objeto de <strong>Q0 a Q100</strong>, escanea tooltips de la TV desde el móvil por QR y guarda todo en SQLite local.',
-    btn_download: 'Descargar v0.2.0-beta',
-    btn_download2: 'Descargar v0.2.0-beta',
+    btn_download: 'Descargar v0.2.1-beta',
+    btn_download2: 'Descargar v0.2.1-beta',
     btn_github: 'GitHub',
     btn_kofi: 'Apoyar en Ko-fi',
     s_engine: 'Motor de precios',
@@ -478,8 +478,8 @@ const I18N = {
     v_15: '15 (RTL + nombres oficiales)',
     h_console: 'Listo para Windows 10/11, Android y consola',
     console_text: 'En Windows, descomprime el zip y abre Poe2StashValuator.exe: no hay instalador. En Android, abre el .apk en el móvil: funciona solo, sin PC. En un iPhone, úsala a través del PC con la misma Wi-Fi.',
-    hash_note: 'La v0.2.0-beta incluye SHA256SUMS.txt para que compruebes la descarga.',
-    li1: 'Windows 10 / 11 (ZIP portable x64, WebView2)',
+    hash_note: 'La v0.2.1-beta incluye SHA256SUMS.txt para que compruebes la descarga.',
+    li1: 'Windows 10 / 11 (ZIP portable en un solo .exe, 2 archivos, WebView2)',
     li2: 'Android 8 o posterior (.apk, sin PC)',
     li3: 'Checklist para mando ordenada por (Fila, Columna)',
     li4: 'Generador Regex en 1 clic (menos de 250 caracteres)',

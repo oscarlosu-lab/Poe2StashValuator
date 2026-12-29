@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.2.1-beta (2026-12-29)
+
+### English
+- Compact Windows portable release: reduced from 652 files / 22 folders (~256 MB uncompressed, ~109 MB ZIP) to **2 files** (`Poe2StashValuator.exe` and `THIRD-PARTY-NOTICES.txt`, ~89 MB uncompressed, ~83 MB ZIP).
+- Web UI assets and offline OCR models are now embedded inside `Poe2StashValuator.exe` and unpacked automatically to `%LocalAppData%\Poe2StashValuator\runtime\`.
+- Replaced the embedded ASP.NET Core server with a lightweight built-in LAN HTTP/1.1 server and removed unused WinRT SDK and satellite language files (~72 MB trimmed).
+- Safer 1-click update migration: upgrading from `v0.2.0-beta` or earlier automatically cleans up old DLLs and folders while preserving your own files, with full rollback on error.
+- Matching signed Android `v0.2.1-beta` APK (`ApplicationVersion 4`) that installs cleanly over `v0.2.0-beta`.
+
+### Español
+- Release portable de Windows compacta: reducida de 652 archivos / 22 carpetas (~256 MB descomprimida, ~109 MB ZIP) a **2 archivos** (`Poe2StashValuator.exe` y `THIRD-PARTY-NOTICES.txt`, ~89 MB descomprimida, ~83 MB ZIP).
+- La interfaz web y los modelos OCR sin conexión van ahora dentro de `Poe2StashValuator.exe` y se extraen automáticamente en `%LocalAppData%\Poe2StashValuator\runtime\`.
+- Servidor LAN HTTP/1.1 ligero propio en lugar de ASP.NET Core y eliminación de archivos sobrantes del SDK WinRT e idiomas satélite (~72 MB menos).
+- Actualización en 1 clic más limpia: al actualizar desde `v0.2.0-beta` o anterior, elimina automáticamente las DLLs y carpetas antiguas respetando tus archivos personales, con reversión completa si falla algo.
+- APK de Android `v0.2.1-beta` firmada con la misma clave (`ApplicationVersion 4`), que se instala encima de `v0.2.0-beta`.
+
 ## v0.2.0-beta (2026-12-28)
 
 ### English

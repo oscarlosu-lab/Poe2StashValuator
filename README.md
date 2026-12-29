@@ -2,10 +2,10 @@
 
 [![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/oscarlosu)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20%2B%20Android-0078D4)
-![Release](https://img.shields.io/badge/Release-v0.2.0--beta-c8a252)
+![Release](https://img.shields.io/badge/Release-v0.2.1--beta-c8a252)
 ![License](https://img.shields.io/badge/License-Non--Commercial%20Source--Available-c8a252)
 
-**English** | [Español](README_ES.md) | [Website](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Easy guide](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#en-que) | [Releases (v0.2.0-beta)](https://github.com/oscarlosu-lab/Poe2StashValuator/releases)
+**English** | [Español](README_ES.md) | [Website](https://oscarlosu-lab.github.io/Poe2StashValuator/) | [Easy guide](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#en-que) | [Releases (v0.2.1-beta)](https://github.com/oscarlosu-lab/Poe2StashValuator/releases)
 
 A **quality-based Path of Exile 2 stash valuator** for Windows 10/11, Android **and console players (PS5 / Xbox)**. It reads your public and Merchant stash tabs through the official Trade2 API, scores item quality (`0–100`, Grade `S–D`), contrasts prices against live market listings weighted by comparable quality, and includes a **Wi-Fi QR Mobile Companion with TV Tooltip OCR**, **Economy Heatmap**, **Controller Reprice Checklist**, and **15 languages**.
 
@@ -17,7 +17,9 @@ A **quality-based Path of Exile 2 stash valuator** for Windows 10/11, Android **
 
 [![Watch the first steps](docs/video/start-en.jpg)](https://oscarlosu-lab.github.io/Poe2StashValuator/manual.html#en-empezar)
 
-## Features (v0.2.0-beta)
+## Features (v0.2.1-beta)
+
+- **Single-file Windows portable**: just `Poe2StashValuator.exe` (and `THIRD-PARTY-NOTICES.txt`), down from 652 files / 22 folders (~256 MB) to 2 files (~89 MB, ~83 MB ZIP), with automatic cleanup when updating from older versions.
 
 - **Item score (0–100), the same on PC and phone**: tier, roll and usefulness of every modifier, one by one, and what to do with the item: identify, sell, check its price, craft, use or discard.
 - **For your build**: paste your Path of Building code in Settings and see how much damage and survival an item would give you. It is an estimate, and optional.
@@ -36,17 +38,17 @@ A **quality-based Path of Exile 2 stash valuator** for Windows 10/11, Android **
 
 This repository distributes **official compiled releases and documentation only**.
 
-1. Download **`Poe2StashValuator-v0.2.0-beta-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
+1. Download **`Poe2StashValuator-v0.2.1-beta-win-x64.zip`** and **`SHA256SUMS.txt`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
 2. Verify the download integrity in PowerShell:
    ```powershell
-   Get-FileHash .\Poe2StashValuator-v0.2.0-beta-win-x64.zip -Algorithm SHA256
+   Get-FileHash .\Poe2StashValuator-v0.2.1-beta-win-x64.zip -Algorithm SHA256
    ```
-3. Extract to any folder and run **`Poe2StashValuator.exe`**.
+3. Extract to any folder (2 files: `Poe2StashValuator.exe` and `THIRD-PARTY-NOTICES.txt`) and run **`Poe2StashValuator.exe`**.
 4. Ensure **Microsoft Edge WebView2 Runtime** is installed (preinstalled on Windows 11).
 
 ## Installation (Android 8 or later)
 
-1. On the phone, download **`Poe2StashValuator-v0.2.0-beta-android.apk`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
+1. On the phone, download **`Poe2StashValuator-v0.2.1-beta-android.apk`** from [Releases](https://github.com/oscarlosu-lab/Poe2StashValuator/releases).
 2. Open it and allow the installation from that source.
 3. Newer versions install over the previous one and keep your data.
 
