@@ -1,5 +1,31 @@
 # Changelog
 
+## v1.0.0
+
+First stable version. / Primera versión estable.
+
+### English
+- Copy an item in the game with Ctrl+C and paste it anywhere in the Windows app with Ctrl+V to get its score.
+- Take several photos in a row: the best item is marked, and the phone vibrates when one stands out.
+- See the scanned item next to the one you wear, property by property.
+- Save several builds and load them from a `pobb.in` link. Attack weapons, armour, evasion, block and Spirit now count, and the app warns you if you would lose attributes that you need.
+- On rare items you can see how many properties can still be added.
+- If an item has not sold after 48 hours, the app suggests asking 10% less; after 96 hours, 20% less.
+- The build can be saved on Android without entering an account.
+- Updating on Windows also removes the files left behind by v0.2.0-beta and earlier. Your own files are kept.
+- The photo reader is now tested in English, Spanish, German, French and Portuguese. Only Spanish has been tested with photos of a real TV.
+
+### Español
+- Copia un objeto en el juego con Ctrl+C y pégalo en cualquier parte de la app de Windows con Ctrl+V para ver su nota.
+- Haz varias fotos seguidas: se marca el mejor objeto y el móvil vibra si alguno destaca.
+- Mira el objeto escaneado junto al que llevas puesto, propiedad a propiedad.
+- Guarda varias builds y cárgalas con un enlace de `pobb.in`. Ahora cuentan las armas de ataque, la armadura, la evasión, el bloqueo y el Espíritu, y la app avisa si perderías atributos que necesitas.
+- En los objetos raros se ve cuántas propiedades se les pueden añadir todavía.
+- Si un objeto lleva 48 horas sin venderse, la app propone pedir un 10 % menos; a las 96 horas, un 20 % menos.
+- En Android se puede guardar la build sin poner una cuenta.
+- Al actualizar en Windows se borran también los archivos que dejaban la v0.2.0-beta y anteriores. Los tuyos se conservan.
+- El lector de fotos se prueba ahora en inglés, español, alemán, francés y portugués. Con fotos de una tele real solo se ha probado en español.
+
 ## v0.2.1-beta (2026-12-29)
 
 ### English

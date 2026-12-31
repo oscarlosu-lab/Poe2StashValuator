@@ -3,6 +3,7 @@
 ## Local-Only Data
 - All synced stash items, market caches, net-worth snapshots, OCR scans, and settings are stored locally in `%LocalAppData%\Poe2StashValuator\data.db`.
 - No personal telemetry or stash data is sent to any third-party server controlled by the author.
+- If you paste a `pobb.in` link as your build, the app downloads that build from `pobb.in`. If you paste the code itself, nothing is requested.
 
 ## Official Session Handling
 - Authentication with Path of Exile 2 happens directly inside an isolated Microsoft Edge WebView2 window.
